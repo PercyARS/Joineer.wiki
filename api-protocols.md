@@ -24,6 +24,7 @@ Percys-iMac:Joineer peixizhao$ curl -H "Content-Type: application/json" -X POST 
 
 
 `Percys-iMac:Joineer peixizhao$ curl  -X GET http://localhost:5000/users/59aa2fb64cdde4609f98ca06`
+
 {
   "59aa2fb64cdde4609f98ca06": "exists"
 }
