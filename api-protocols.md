@@ -30,6 +30,10 @@ Percys-iMac:Joineer peixizhao$ curl -H "Content-Type: application/json" -X POST 
 }
 
 
+**/login/**
+
+get: username(str) password(str)
+
 `Percys-iMac:Joineer peixizhao$ curl -H "Content-Type: application/json" -X POST -d '{"username":"xyz","password":"xyz"}' http://localhost:5000/login/`
 
 {
