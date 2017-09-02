@@ -30,15 +30,14 @@ Percys-iMac:Joineer peixizhao$ curl -H "Content-Type: application/json" -X POST 
 }
 
 
-`Percys-iMac:Joineer peixizhao$ curl -H "Content-Type: application/json" -X POST -d `
+`Percys-iMac:Joineer peixizhao$ curl -H "Content-Type: application/json" -X POST -d '{"username":"xyz","password":"xyz"}' http://localhost:5000/login/`
 
-'{"username":"xyz","password":"xyz"}' http://localhost:5000/login/
 {
   "password": "verified"
 }
-`Percys-iMac:Joineer peixizhao$ curl -H "Content-Type: application/json" -X POST -d `
 
-'{"username":"xyz","password":"abc"}' http://localhost:5000/login/
+`Percys-iMac:Joineer peixizhao$ curl -H "Content-Type: application/json" -X POST -d '{"username":"xyz","password":"abc"}' http://localhost:5000/login/`
+
 {
   "password": "incorrect"
 }
