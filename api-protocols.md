@@ -35,7 +35,7 @@ get: username(str) password(str)
 `Percys-iMac:Joineer peixizhao$ curl -H "Content-Type: application/json" -X POST -d '{"username":"xyz","password":"xyz"}' http://localhost:5000/login/`
 
 {
-  "password": "verified"
+  "userID":"59af2d0d4cdde479a23d03e7","password": "verified"
 }
 
 `Percys-iMac:Joineer peixizhao$ curl -H "Content-Type: application/json" -X POST -d '{"username":"xyz","password":"abc"}' http://localhost:5000/login/`
