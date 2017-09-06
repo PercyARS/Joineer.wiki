@@ -10,7 +10,7 @@ Percys-iMac:Joineer peixizhao$ curl -H "Content-Type: application/json" -X POST 
 `
 
 {
-  "59aa2fb64cdde4609f98ca06": "created"
+  "userID":59aa2fb64cdde4609f98ca06","status": "created"
 }
 
 
@@ -19,7 +19,7 @@ Percys-iMac:Joineer peixizhao$ curl -H "Content-Type: application/json" -X POST 
 `
 
 {
-  "59aa2fb64cdde4609f98ca06": "exists"
+  "userID":"59aa2fb64cdde4609f98ca06","status": "exists"
 }
 
 
@@ -41,6 +41,6 @@ get: username(str) password(str)
 `Percys-iMac:Joineer peixizhao$ curl -H "Content-Type: application/json" -X POST -d '{"username":"xyz","password":"abc"}' http://localhost:5000/login/`
 
 {
-  "password": "incorrect"
+  "username/password": "incorrect"
 }
 
