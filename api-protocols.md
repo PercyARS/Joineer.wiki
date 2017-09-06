@@ -23,11 +23,9 @@ Percys-iMac:Joineer peixizhao$ curl -H "Content-Type: application/json" -X POST 
 }
 
 
-`Percys-iMac:Joineer peixizhao$ curl  -X GET http://localhost:5000/users/59aa2fb64cdde4609f98ca06`
+`Percys-iMac:Desktop peixizhao$ curl -X GET http://localhost:5000/users/59af2d0d4cdde479a23d03e7`
 
-{
-  "59aa2fb64cdde4609f98ca06": "exists"
-}
+{"_id": "59af2d0d4cdde479a23d03e7", "username": "xyz", "gender": true, "age": 22}
 
 
 **/login/**
