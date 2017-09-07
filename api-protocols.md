@@ -28,6 +28,13 @@ Percys-iMac:Joineer peixizhao$ curl -H "Content-Type: application/json" -X POST 
 {"_id": "59af2d0d4cdde479a23d03e7", "username": "xyz", "gender": true, "age": 22}
 
 
+`Percys-iMac:Desktop peixizhao$ curl  -X GET http://52.60.73.69:5000/users/59aa2f604cdde4608930b986`
+
+{
+  "59aa2f604cdde4608930b986": "does not exist"
+}
+
+
 **/login/**
 
 get: username(str) password(str)
