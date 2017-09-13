@@ -18,8 +18,3 @@ event json components:
 
 ***
 
-**Events Json for Single Payment:**
-{"title": "xxx", "time": "xxx", "date": "xxx", "headcount": {"number":"xxx"}, "payment": "xxx", "location":{"latitude":"xxx", "longitude":"xxx"}, "constraints": [{"age":"xxx", "gender": "xxx", "number": "xxx"}, {"age":"xxx", "gender": "xxx", "number": "xxx"}.....]}
-
-**Events Json for Sum Payment:**
-{"title": "xxx", "time": "xxx", "date": "xxx", "headcount": {"min": "xxx", "max": "xxx"}, "payment": "xxx", "location":{"latitude":"xxx", "longitude":"xxx"}, "constraints": [{"age":"xxx", "gender": "xxx", "number": "xxx"}, {"age":"xxx", "gender": "xxx", "number": "xxx"}.....]}
