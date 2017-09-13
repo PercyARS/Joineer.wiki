@@ -35,6 +35,8 @@ Percys-iMac:Joineer peixizhao$ curl -H "Content-Type: application/json" -X POST 
   "userID": "59aa2f604cdde4608930b986"
 }
 
+***
+
 
 **/login/**
 
@@ -52,3 +54,8 @@ get: username(str) password(str)
   "username/password": "incorrect"
 }
 
+
+***
+
+
+**/events/**
