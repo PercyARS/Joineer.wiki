@@ -8,11 +8,19 @@ event json components:
    2. min is required if user entered sum for payment
    3. min <= max check
 5. payment (double)
-   1. this will always be the sume
+   1. this will always be the sum!
    2. payment > 0 check
-6. constraint (optional) {age:{min:(int),max:(int)}, gendercount:{male:(int), female:(int)}}
+6. constraints (optional) 
+{
+    "1": {age:{min: (int), max:(int), headcount:(int)}}
+    "2": {age:{min: (int), max:(int), headcount:(int)}}
+    "3": {gender:{true:(int), false:(int)}}
+    ...
+}
    1. age min <= max check
-   2. if headcount min = max,  sums of gendercount = headcount; otherwise, min headcount <= sum of gendercount <= max headcount 
+   2. can only have 1 gender constraint
+   3. multiple age constraints cannot have any overlap
+   4. sum of headcount <= max headcount
 
 
 
