@@ -20,7 +20,15 @@ event json components:
         ...
     }
 ```
-
+Some Modification
+```   
+    {
+        "1", optional: {age_min: (int, optional), age_max:(int, optional), gender:(bool, optional), headcount:(int)}
+        "2", optional: {age_min: (int, optional), age_max:(int, optional), gender:(bool, optional), headcount:(int)}
+        "3", optional: {age_min: (int, optional), age_max:(int, optional), gender:(bool, optional), headcount:(int)}
+        ...
+    }
+```
 
 
    1. age min <= max check
