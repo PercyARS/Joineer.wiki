@@ -10,6 +10,7 @@ event json components:
 5. payment (double)
    1. this will always be the sum!
    2. payment > 0 check
+
 6. constraints (optional) 
 
 ```   
