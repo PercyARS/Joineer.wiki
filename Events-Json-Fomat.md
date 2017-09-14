@@ -13,12 +13,12 @@ event json components:
 6. constraints (optional) 
 
    
-`    {`
-        `"1": {age:{min: (int), max:(int), headcount:(int)}}``
-        `"2": {age:{min: (int), max:(int), headcount:(int)}}``
-        `"3": {gender:{true:(int), false:(int)}}``
-        `...`
-    `}`
+    {
+        "1": {age:{min: (int), max:(int), headcount:(int)}}``
+        "2": {age:{min: (int), max:(int), headcount:(int)}}``
+        "3": {gender:{true:(int), false:(int)}}``
+        ...
+    }
 
 
 
