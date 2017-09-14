@@ -37,7 +37,7 @@ Some Modification
    3. multiple age constraints cannot have any overlap
    4. sum of age or gender headcount <= max headcount
 
-
+Change: only 1 & 4 applies
 
 ***
 
