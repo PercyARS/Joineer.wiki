@@ -80,8 +80,9 @@ get: username(str) password(str)
 **/events/**
 
 preliminary: 
-POST-send in event json, with additional json element `"userID":id`
-    -response: 
+POST
+1. send in event json, with additional json element `"userID":id`
+2. response: 
 
 201
 ```
@@ -90,3 +91,4 @@ POST-send in event json, with additional json element `"userID":id`
   "status": "created"
 }
 ```
+
