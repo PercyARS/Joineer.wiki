@@ -26,7 +26,7 @@ event json components:
    1. age min <= max check
    2. can only have 1 gender constraint
    3. multiple age constraints cannot have any overlap
-   4. sum of headcount <= max headcount
+   4. sum of age or gender headcount <= max headcount
 
 
 
