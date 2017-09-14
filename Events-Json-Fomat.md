@@ -11,12 +11,14 @@ event json components:
    1. this will always be the sum!
    2. payment > 0 check
 6. constraints (optional) 
+
 `{`
     `"1": {age:{min: (int), max:(int), headcount:(int)}}`
     `"2": {age:{min: (int), max:(int), headcount:(int)}}`
     `"3": {gender:{true:(int), false:(int)}}`
     `...`
 `}`
+
    1. age min <= max check
    2. can only have 1 gender constraint
    3. multiple age constraints cannot have any overlap
