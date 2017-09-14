@@ -12,13 +12,14 @@ event json components:
    2. payment > 0 check
 6. constraints (optional) 
 
-   
-    `{
+```   
+    {
         "1": {age:{min: (int), max:(int), headcount:(int)}}
         "2": {age:{min: (int), max:(int), headcount:(int)}}
         "3": {gender:{true:(int), false:(int)}}
         ...
-    }`
+    }
+```
 
 
 
