@@ -15,15 +15,6 @@ event json components:
 
 ```   
     {
-        "1": {age:{min: (int), max:(int), headcount:(int)}}
-        "2": {age:{min: (int), max:(int), headcount:(int)}}
-        "3": {gender:{true:(int), false:(int)}}
-        ...
-    }
-```
-Some Modification
-```   
-    {
         "1", optional: {age_min: (int, optional), age_max:(int, optional), gender:(bool, optional), headcount:(int)}
         "2", optional: {age_min: (int, optional), age_max:(int, optional), gender:(bool, optional), headcount:(int)}
         "3", optional: {age_min: (int, optional), age_max:(int, optional), gender:(bool, optional), headcount:(int)}
@@ -33,11 +24,7 @@ Some Modification
 
 
    1. age min <= max check
-   2. can only have 1 gender constraint
-   3. multiple age constraints cannot have any overlap
-   4. sum of age or gender headcount <= max headcount
-
-Change: only 1 & 4 applies
+   2. sum of all headcounts <= max headcount
 
 ***
 
