@@ -1,17 +1,17 @@
 event json components:
 
-1. title (string)
-2. time (unix timestamp)
-3. location: {latitude: (signed double),longitude: (signed double)}
-4. headcount(optional): {min: (optional, int), max: (optional, int)}
+- title (string)
+- time (utc unix timestamp)
+- location: {latitude: (signed double),longitude: (signed double)}
+- headcount(optional): {min: (optional, int), max: (optional, int)}
    1. min = max if fixed number of people
    2. min is required if user entered sum for payment
    3. min <= max check
-5. payment (double)
+- payment (double)
    1. this will always be the sum!
    2. payment > 0 check
 
-6. constraints (optional) 
+- constraints (optional) 
 
 ```   
     {
