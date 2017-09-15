@@ -33,7 +33,7 @@ event json components:
 
 ***
 
-`
+```
 root_parser.add_argument('host_id', required=True, type=str, action='append')
 root_parser.add_argument('time', required=True, type=dict)
 root_parser.add_argument('location', required=True, type=dict)
@@ -60,4 +60,4 @@ constraint_parser.add_argument('age_min', type=int, required=False, location='co
 constraint_parser.add_argument('age_max', type=int, required=False, location='constraint')
 constraint_parser.add_argument('gender', type=bool, required=False, location='constraint')
 constraint_parser.add_argument('headcount', type=int, required=True, location='constraint')
-`
+```
