@@ -33,3 +33,31 @@ event json components:
 
 ***
 
+`
+root_parser.add_argument('host_id', required=True, type=str, action='append')
+root_parser.add_argument('time', required=True, type=dict)
+root_parser.add_argument('location', required=True, type=dict)
+root_parser.add_argument('headcount', required=False, type=dict)
+root_parser.add_argument('payment', required=True, type=float)
+root_parser.add_argument('constraint', required=False, type=dict, action='append')
+
+
+location_parser = reqparse.RequestParser()
+location_parser.add_argument('latitude', type=float, required=True, location='location')
+location_parser.add_argument('longitude', type=float, required=True, location='location')
+#TODO: nested_one_args = location_parser.parse_args(req=root_args)
+
+time_parser = reqparse.RequestParser()
+time_parser.add_argument('starttime', type=int, required=True, location='time')
+time_parser.add_argument('endtime', type=int, required=False, location='time')
+
+headcount_parser = reqparse.RequestParser()
+headcount_parser.add_argument('min', type=int, required=False, location='headcount')
+headcount_parser.add_argument('max', type=int, required=False, location='headcount')
+
+constraint_parser = reqparse.RequestParser()
+constraint_parser.add_argument('age_min', type=int, required=False, location='constraint')
+constraint_parser.add_argument('age_max', type=int, required=False, location='constraint')
+constraint_parser.add_argument('gender', type=bool, required=False, location='constraint')
+constraint_parser.add_argument('headcount', type=int, required=True, location='constraint')
+`
