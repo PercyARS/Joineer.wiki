@@ -81,7 +81,7 @@ get: username(str) password(str)
 
 preliminary: 
 - POST
-'''
+```
 {
 	"title":"FirstEvent",
 	"host_id":["1","2"],
@@ -113,7 +113,7 @@ preliminary:
 		}
 	]
 }
-'''
+```
 2. response: 
 
 201
