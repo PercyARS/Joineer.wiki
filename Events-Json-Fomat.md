@@ -4,7 +4,7 @@ event json components:
 - host (array of user_ids)
 - time 
    - {starttime: (long), endtime: (optional, long)}
-
+   - starttime must be in the future
 - location
    - {latitude: (signed double),longitude: (signed double)}
 
