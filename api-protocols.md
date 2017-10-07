@@ -84,30 +84,30 @@ preliminary:
 ```
 {
 	"title":"FirstEvent",
-	"host_id":["1","2"],
+	"host_id":["AES1231","2SSFS423"],
 	"time":{
-		"starttime":"0",
-		"endtime":"1"
+		"starttime":0,
+		"endtime":1
 	},
 	"location":{
-		"latitude":"100.01",
-		"longitude":"-99.99"
+		"latitude":100.01,
+		"longitude":-99.99
 	},
 	"headcount":{
-		"min":"0",
-		"max":"999"
+		"min":0,
+		"max":999
 	},
-	"payment":"100.00",
+	"payment":100.00,
 	"constraint":[
 		{
-			"age_min":"10",
-			"age_max": "15",
+			"age_min":10,
+			"age_max": 15,
 			"gender":"True",
-			"headcount":"100"
+			"headcount":100
 		},
 		{
-			"age_min":"20",
-			"age_max": "25",
+			"age_min":20,
+			"age_max": 25,
 			"gender":"False",
 			"headcount":"100"
 		}
