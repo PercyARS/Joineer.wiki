@@ -77,7 +77,7 @@ get: username(str) password(str)
 ***
 
 
-**/events/**
+**/event/**
 
 preliminary: 
 - POST
