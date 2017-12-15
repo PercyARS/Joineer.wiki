@@ -3,6 +3,12 @@
 
 ***
 
+**/eventList/**
+pull to refresh post input format: {"latitude": Double, "longitude": Double}
+expected output:  "publishedList": {[{"title": EventTitle1, "ID": EventID1, "distance": distance1(km)}, {"title": EventTitle2, "ID": EventID2, "distance": distance2(km)}, .......]}   
+
+***
+
 **/user/**
 
 post:username(str) gender(bool) age(int) password(string?)
