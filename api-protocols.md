@@ -7,7 +7,7 @@
 
 pull to refresh post input format: 
 ```
-{"max_distance"(optional):Double, "latitude": Double, "longitude": Double}
+{"max_distance"(optional):Double, "latitude": Double, "longitude": Double, "page": int, "per_page":int}
 ```
 
 expected output:  "publishedList": 
