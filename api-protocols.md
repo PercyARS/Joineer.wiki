@@ -14,6 +14,17 @@ expected output:  "publishedList":
 ```
 {[{"title": EventTitle1, "ID": EventID1, "distance": distance1(km)}, {"title": EventTitle2, "ID": EventID2, "distance": distance2(km)}, .......]}   
 ```
+```
+{
+
+	"latitude":43.64346940000221,
+	"longitude":-79.3283065,
+	"page":2,
+	"per_page":10,
+	"max_distance":5000000000
+}
+```
+
 ***
 
 **/user/**
