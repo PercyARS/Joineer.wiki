@@ -148,3 +148,89 @@ preliminary:
 }
 ```
 
+
+- GET /event/event_id(String)
+Response
+
+```
+{
+    "state": "new",
+    "title": "SeventhEvent",
+    "payment": 100,
+    "goinee": [],
+    "location": {
+        "longitude": -69.3983065,
+        "latitude": 42.63946940000221
+    },
+    "time": {
+        "starttime": 1505878676
+    },
+    "hosts": [
+        {
+            "_id": "59c0a2314cdde429f4fdc3e0",
+            "username": "xyz",
+            "gender": true,
+            "age": 22
+        }
+    ],
+    "headcount": {
+        "min": "0"
+    },
+    "constraint": [
+        {
+            "gender": "true",
+            "headcount": "100"
+        },
+        {
+            "age_min": "20",
+            "age_max": "25",
+            "gender": "False",
+            "headcount": "100"
+        }
+    ],
+    "ID": "5a4c3f134cdde417e6762928"
+}
+```
+
+```
+{
+	"title":"FirstEvent",
+	"host_id":["AES1231","2SSFS423"],
+	"time":{
+		"starttime":0,
+		"endtime":1
+	},
+	"location":{
+		"latitude":100.01,
+		"longitude":-99.99
+	},
+	"headcount":{
+		"min":0,
+		"max":999
+	},
+	"payment":100.00,
+	"constraint":[
+		{
+			"age_min":10,
+			"age_max": 15,
+			"gender":"True",
+			"headcount":100
+		},
+		{
+			"age_min":20,
+			"age_max": 25,
+			"gender":"False",
+			"headcount":"100"
+		}
+	]
+}
+```
+2. response: 
+
+201
+```
+{
+  "eventID":59aa2fb64cdde4609f98ca06",
+  "status": "created"
+}
+```
