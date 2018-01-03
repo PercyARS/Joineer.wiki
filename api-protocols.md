@@ -191,46 +191,11 @@ Response
     "ID": "5a4c3f134cdde417e6762928"
 }
 ```
+OR 
 
 ```
 {
-	"title":"FirstEvent",
-	"host_id":["AES1231","2SSFS423"],
-	"time":{
-		"starttime":0,
-		"endtime":1
-	},
-	"location":{
-		"latitude":100.01,
-		"longitude":-99.99
-	},
-	"headcount":{
-		"min":0,
-		"max":999
-	},
-	"payment":100.00,
-	"constraint":[
-		{
-			"age_min":10,
-			"age_max": 15,
-			"gender":"True",
-			"headcount":100
-		},
-		{
-			"age_min":20,
-			"age_max": 25,
-			"gender":"False",
-			"headcount":"100"
-		}
-	]
-}
-```
-2. response: 
-
-201
-```
-{
-  "eventID":59aa2fb64cdde4609f98ca06",
-  "status": "created"
+    "eventID": "5a4c3f134cdde417e6762922",
+    "status": "does not exist"
 }
 ```
